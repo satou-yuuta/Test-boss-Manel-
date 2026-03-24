@@ -1,0 +1,46 @@
+/*priority of styling that will take effetct:
+1.) inline = the styling is in beside the element itself
+2.) id = an element is assigned an id, will have more specificity and priority in styling changes compared to class
+3.) class = an element is assigned a class
+4.) type = least prioritized
+*/
+
+#loneid /*for styling an id*/
+{
+    text-align: end;
+    font-size: 150px;
+}
+
+h3 /*for styling a plain element*/
+{
+    color: brown;
+    text-align: end ;
+}
+
+.div1
+{ 
+    background-color: purple;
+    width: auto;
+    height: auto;
+    padding: 30px;
+    margin: 100px;
+}
+
+.div2 /*use dot for styling a class, use hash for styling an id*/
+{
+    background-color: blue;
+    width: auto ; 
+    height: auto; 
+    padding: 100px; /*space between the element inside and the border*/
+    margin: 100px; /*space between the border and the nearby elements*/
+    font-family: Arial;
+    font-size: 30px;
+    font-weight: bold; /*how thick*/
+    border: 30px solid black; /*thickness of the border itself*/
+}
+
+td, th, table
+{
+    border: 2px solid blue;
+    border-collapse: collapse;
+}
